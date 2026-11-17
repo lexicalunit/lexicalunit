@@ -18,6 +18,7 @@ rsync -av --chmod=a+r --rsh=ssh \
     darwi \
     github \
     lists \
+    magiccon-atlanta-2026 \
     nanodbc \
     pancake \
     resume \
