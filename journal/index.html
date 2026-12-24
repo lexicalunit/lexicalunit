@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Journal · Lexical Unit</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/www/css/site.css" />
+    <style>
+      h1 {
+        margin: 1rem 0 1.5rem;
+        font-size: clamp(1.6rem, 4vw, 2.25rem);
+      }
+      .entries {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+        gap: 1.5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .entry a {
+        display: block;
+        height: 100%;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--bg-raised);
+        transition: border-color 0.2s ease;
+      }
+      .entry a:hover {
+        border-color: var(--accent);
+      }
+      .entry img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+      }
+      .entry-text {
+        padding: 1rem;
+      }
+      .entry h2 {
+        margin: 0;
+        font-size: 1.1rem;
+      }
+      .entry p {
+        margin: 0.35rem 0 0;
+        color: var(--fg-dim);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="masthead">
+        <a class="wordmark" href="/">Lexical&nbsp;Unit</a>
+      </header>
+
+      <main>
+        <h1>Journal</h1>
+
+        <!-- Newest first. -->
+        <ul class="entries">
+          <li class="entry">
+            <a href="/magiccon-atlanta-2026/">
+              <img src="/magiccon-atlanta-2026/thumbs/IMG_7366.jpg" alt="" />
+              <div class="entry-text">
+                <h2>MagicCon Atlanta 2026</h2>
+                <p><time datetime="2026-11-13">November 13–15, 2026</time> · 26 photos</p>
+                <p>Signed cards, artist tokens, pins and other finds.</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </main>
+    </div>
+  </body>
+</html>

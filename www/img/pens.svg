@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 62" width="46" height="62"
+     fill="none" stroke="#ffffff" stroke-width="3"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- fountain pen nib, point down -->
+  <path d="M13 3.5 H33 V17 C40 23 42 29 39 36 L23 58.5 L7 36 C4 29 6 23 13 17 Z" />
+  <!-- edge of the grip section -->
+  <path d="M13 11 H33" />
+  <!-- breather hole and slit -->
+  <circle cx="23" cy="29" r="4" />
+  <path d="M23 33 V57" />
+</svg>

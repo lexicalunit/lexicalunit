@@ -19,6 +19,9 @@
         font-weight: 600;
         font-size: 1.75rem;
       }
+      .back { margin: 0 auto 8px; max-width: 1400px; }
+      .back a { color: #aaa; text-decoration: none; }
+      .back a:hover, .back a:focus-visible { color: violet; }
       .grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -85,6 +88,7 @@
     </style>
   </head>
   <body>
+    <p class="back"><a href="/journal">&#8249; Journal</a></p>
     <h1>MagicCon Atlanta 2026</h1>
     <div class="grid" id="grid"></div>
 

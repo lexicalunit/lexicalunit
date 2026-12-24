@@ -17,10 +17,12 @@ rsync -av --chmod=a+r --rsh=ssh \
     index.html \
     darwi \
     github \
+    journal \
     lists \
     magiccon-atlanta-2026 \
     nanodbc \
     pancake \
+    pens \
     resume \
     town \
     www \

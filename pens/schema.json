@@ -1,0 +1,65 @@
+{
+  "pens": {
+    "one": "pen",
+    "title": ["brand", "model"],
+    "fields": [
+      { "key": "brand", "label": "Brand", "type": "choice", "required": true, "filter": true, "options": [] },
+      { "key": "model", "label": "Model", "type": "text", "required": true },
+      { "key": "finish", "label": "Color / finish", "type": "text" },
+      {
+        "key": "filler", "label": "Filler", "type": "choice", "filter": true,
+        "options": ["Cartridge", "Cartridge / converter", "Eyedropper", "Piston", "Vacuum", "Lever", "Button", "Aerometric", "Snorkel", "Crescent", "Bulb"]
+      },
+      {
+        "key": "body", "label": "Body material", "type": "choice", "filter": true,
+        "options": ["Resin", "Acrylic", "Ebonite", "Celluloid", "Metal", "Wood", "Urushi", "Demonstrator"]
+      },
+      { "key": "acquired", "label": "Acquired", "type": "date" },
+      { "key": "seal", "label": "Seal", "type": "scale", "steps": 5, "low": "dries out", "high": "airtight", "filter": true },
+      { "key": "notes", "label": "Notes", "type": "longtext" }
+    ]
+  },
+  "nibs": {
+    "one": "nib",
+    "title": ["brand", "material", "size", "grind"],
+    "fields": [
+      { "key": "size", "label": "Size", "type": "choice", "filter": true, "options": ["EF", "F", "MF", "M", "B", "BB"] },
+      {
+        "key": "material", "label": "Material", "type": "choice", "filter": true,
+        "options": ["Steel", "14k gold", "18k gold", "21k gold", "Titanium", "Palladium"]
+      },
+      {
+        "key": "grind", "label": "Grind", "type": "choice", "filter": true,
+        "options": ["Round", "Stub", "Italic", "Cursive italic", "Architect", "Oblique", "Needlepoint", "Fude", "Zoom"]
+      },
+      { "key": "flex", "label": "Flex", "type": "choice", "filter": true, "options": ["Nail", "Firm", "Soft", "Semi-flex", "Flex"] },
+      { "key": "feed", "label": "Feed", "type": "choice", "filter": true, "options": ["Plastic", "Ebonite", "3D-printed resin", "Metal"] },
+      { "key": "brand", "label": "Nib brand", "type": "choice", "options": ["Bock", "JoWo", "Schmidt"] },
+      { "key": "fitting", "label": "Fitting", "type": "text", "hint": "e.g. #6, TWSBI Eco unit" },
+      { "key": "smoothness", "label": "Feel", "type": "scale", "steps": 5, "low": "glassy", "high": "scratchy", "filter": true },
+      { "key": "wetness", "label": "Flow", "type": "scale", "steps": 5, "low": "wet", "high": "dry", "filter": true },
+      { "key": "notes", "label": "Notes", "type": "longtext" }
+    ]
+  },
+  "inks": {
+    "one": "ink",
+    "title": ["brand", "name"],
+    "fields": [
+      { "key": "brand", "label": "Brand", "type": "choice", "required": true, "filter": true, "options": [] },
+      { "key": "name", "label": "Name", "type": "text", "required": true },
+      { "key": "have", "label": "Format", "type": "flags", "options": ["Bottle", "Sample"] },
+      { "key": "status", "label": "Status", "type": "flags", "options": ["Used up"] },
+      { "key": "color", "label": "Color", "type": "color" },
+      {
+        "key": "hue", "label": "Hue group", "type": "hue",
+        "options": ["Red", "Pink", "Orange", "Yellow", "Green", "Teal", "Blue", "Purple", "Brown", "Black / gray"]
+      },
+      { "key": "base", "label": "Type", "type": "choice", "filter": true, "options": ["Dye", "Pigment", "Iron gall"] },
+      {
+        "key": "traits", "label": "Traits", "type": "flags", "filter": true,
+        "options": ["Shading", "Sheen", "Shimmer", "Color-shifting", "Lubricated", "Waterproof", "Scented"]
+      },
+      { "key": "notes", "label": "Notes", "type": "longtext" }
+    ]
+  }
+}

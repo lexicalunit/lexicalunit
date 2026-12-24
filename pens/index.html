@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pens · Lexical Unit</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/www/css/site.css" />
+    <link rel="stylesheet" href="/www/css/lists.css" />
+    <link rel="stylesheet" href="pens.css" />
+    <script type="module" src="pens.js"></script>
+  </head>
+  <body data-view="grid">
+    <div class="shell">
+      <header class="topbar">
+        <a class="wordmark" href="/">Lexical&nbsp;Unit</a>
+        <nav aria-label="Collection">
+          <ul class="tabs">
+            <li><a data-tab="pens" href="?tab=pens">Pens</a></li>
+            <li><a data-tab="inks" href="?tab=inks">Inks</a></li>
+            <li><a data-tab="nibs" href="?tab=nibs">Nibs</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <div class="intro">
+          <h1>Pens</h1>
+          <p class="stats"></p>
+        </div>
+
+        <div class="toolbar" role="search">
+          <label class="search control">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="7" cy="7" r="5" />
+              <path d="M11 11l3.5 3.5" stroke-linecap="round" />
+            </svg>
+            <span class="visually-hidden">Search</span>
+            <input type="search" placeholder="Search" autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <div class="decades quick" role="group" aria-label="Show"></div>
+          <button type="button" class="control filter-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
+          <label>
+            <span class="visually-hidden">Sort by</span>
+            <select class="sort control"></select>
+          </label>
+        </div>
+
+        <div class="filters" id="filters" hidden></div>
+        <ul class="items"></ul>
+        <div class="empty" hidden></div>
+      </main>
+    </div>
+
+    <dialog class="sheet" aria-labelledby="sheet-title"></dialog>
+  </body>
+</html>

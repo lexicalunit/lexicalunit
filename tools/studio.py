@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Local authoring server for the lists at /lists.
+"""Local authoring server for the lists at /lists and the pens at /pens.
 
 Serves the repository exactly like `python3 -m http.server` does, and adds a
 localhost-only JSON API under /api that can search metadata providers for
 artwork, size it the same way www/img/*/fix.sh does, and edit the
-lists/<type>/data.json files in place.
+lists/<type>/data.json files in place. The pen catalog's half of the API is in
+pens_api.py.
 
 Nothing here is ever deployed: publish.sh rsyncs static files only, and the
 admin UI in lists/admin.js refuses to build itself unless /api/config answers.
@@ -36,6 +37,8 @@ import urllib.request
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+
+from pens_api import PensApi
 
 REPO = Path(__file__).resolve().parent.parent
 LISTS = REPO / "lists"
@@ -904,6 +907,8 @@ ROUTES = {
     ("GET", "sizes"): api_sizes,
 }
 
+PENS = PensApi(sys.modules[__name__])
+
 
 class StudioHandler(SimpleHTTPRequestHandler):
     server_version = "lexicalunit-studio"
@@ -963,6 +968,9 @@ class StudioHandler(SimpleHTTPRequestHandler):
 
     def route(self, method, parts, query):
         head = parts[0] if parts else ""
+
+        if head == "pens":
+            return PENS.route(self, method, parts[1:], query)
 
         handler = ROUTES.get((method, head))
         if handler and len(parts) == 1:
@@ -1088,6 +1096,7 @@ def main():
     )
 
     print(f"studio serving {REPO} at http://localhost:{args.port}/lists/?type=games")
+    print(f"pens at http://localhost:{args.port}/pens/")
     print(f"lists: {', '.join(list_types())}")
     print("artwork: Wikipedia (no key needed) for every list")
     if unconfigured:

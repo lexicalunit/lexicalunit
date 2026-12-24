@@ -39,6 +39,32 @@ Artwork is optional: an entry with `"hero": ""` renders a placeholder on the pag
 
 To add a new list, create `lists/<type>/data.json` (copying the shape of an existing one) and `www/img/<type>/`, then add the type to the nav tabs and `TYPES` in `lists/index.html` (and to `WIDE` too if its artwork is landscape rather than a poster). The studio picks it up automatically.
 
+## Editing the pens
+
+Double-click `Pens.command`, or run `./studio.sh 8000 pens/`. The catalog at `/pens` gets Add and Edit buttons while the studio is running, and is read-only everywhere else. The bar at the bottom commits the `pens` folder without pushing.
+
+`pens/data.json` holds pens, nibs and inks as separate records that refer to each other by `id`. A pen lists the nibs that fit it in `nibs`, the installed one in `nib`, and every fill in `inkings`; the fill with no `emptied` date is the current ink. Photos are in `pens/photos/`, saved at up to 1600px on the long edge with location data removed. JPEG, PNG, WebP and HEIC all work.
+
+To record something new, add a line to `pens/schema.json`. The forms, detail view, search, filters and sorting are all built from it, and existing records show the new field as blank until you fill it in. The types are `text`, `longtext`, `choice` (suggestions, but any value can be typed), `flags` (tick any number), `scale` and `date`. `"filter": true` adds the field to the filter panel.
+
+This repo is public, so committed entries are visible on GitHub as soon as they are pushed, before any deploy.
+
+## Adding to the journal
+
+Each entry in `journal/index.html` links to a page of its own, such as `magiccon-atlanta-2026/`. For a new gallery, copy that folder's `index.html` and list the new photos in it, then add the folder to `publish.sh` and an entry to the journal, newest first.
+
+Make the photos from the originals with these, run in the new folder. They apply the rotation and remove EXIF data, including location:
+
+```sh
+mkdir thumbs
+for f in /path/to/originals/*; do
+  n="$(basename "${f%.*}").jpg"
+  convert "$f" -auto-orient -resize '2400x2400>' -strip -quality 85 "$n"
+  convert "$n" -resize '800x800>' -strip -quality 85 "thumbs/$n"
+done
+exiftool -r -if '$EXIF:all or $XMP:all or $GPS:all' -p '$FileName' .  # should list nothing
+```
+
 ## Publishing
 
 ```sh

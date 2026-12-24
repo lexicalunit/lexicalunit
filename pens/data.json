@@ -1,0 +1,1149 @@
+{
+  "inks": [
+    {
+      "base": "Dye",
+      "brand": "Colorverse",
+      "color": "#8d8078",
+      "have": [
+        "Sample"
+      ],
+      "id": "colorverse-costar",
+      "name": "Costar",
+      "notes": "Warm gray-brown. 5 ml mini bottle. Medium water resistance.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Colorverse",
+      "color": "#cf4056",
+      "have": [
+        "Sample"
+      ],
+      "id": "colorverse-hubble",
+      "name": "Hubble",
+      "notes": "Red with gold sheen. 5 ml mini bottle.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Colorverse",
+      "color": "#0a9a98",
+      "have": [
+        "Sample"
+      ],
+      "id": "colorverse-photon",
+      "name": "Photon",
+      "notes": "Bright teal. 5 ml mini bottle."
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#e0a020",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-amber-yellow-copper",
+      "name": "Amber Yellow-Copper",
+      "notes": "Pearlescent series. Amber yellow with copper shimmer. Wet flow.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#6a35a0",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-brilliant-violet-copper",
+      "name": "Brilliant Violet-Copper",
+      "notes": "Pearlescent series. Violet with copper shimmer. Wet flow.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#2b62c0",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-columbia-blue-copper",
+      "name": "Columbia Blue-Copper",
+      "notes": "Pearlescent series. Bright blue with copper shimmer. Wet flow.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#1593c9",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-cyan-blue-copper",
+      "name": "Cyan Blue-Copper",
+      "notes": "Pearlescent series. Cyan blue with copper shimmer. Wet flow.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#1f8a5a",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-heliogen-green-copper",
+      "name": "Heliogen Green-Copper",
+      "notes": "Pearlescent series. Medium green with copper shimmer. Wet flow.",
+      "status": [
+        "Used up"
+      ],
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "De Atramentis",
+      "color": "#9a5f24",
+      "have": [
+        "Sample"
+      ],
+      "id": "de-atramentis-pearlescent-whisky-brown-copper",
+      "name": "Whisky Brown-Copper",
+      "notes": "Pearlescent series. Golden brown with copper shimmer.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#5cb03c",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-appletini",
+      "name": "Appletini",
+      "notes": "Bright green.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#2358b8",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-blue-velvet",
+      "name": "Blue Velvet",
+      "notes": "Vibrant medium blue with red sheen.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Pigment",
+      "brand": "Diamine",
+      "color": "#2f7fc4",
+      "have": [
+        "Bottle"
+      ],
+      "id": "diamine-forever-skyline",
+      "name": "Forever Skyline",
+      "notes": "Permanent and lightfast. Shake before use, and do not let it dry in a pen.",
+      "traits": [
+        "Waterproof"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#ec4a8e",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-hope-pink",
+      "name": "Hope Pink",
+      "notes": "Bright pink."
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#1d4c94",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-jack-frost",
+      "name": "Jack Frost",
+      "notes": "Saturated blue with blue shimmer and strong pink sheen. Can smear.",
+      "traits": [
+        "Shading",
+        "Sheen",
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#1c8f96",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-marine",
+      "name": "Marine",
+      "notes": "Teal-turquoise.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#1c4fa0",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-polar-glow",
+      "name": "Polar Glow",
+      "notes": "Saturated blue with strong red-pink sheen. Can smear.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#5fc2ae",
+      "have": [
+        "Bottle"
+      ],
+      "id": "diamine-soft-mint",
+      "name": "Soft Mint",
+      "notes": "Pale mint teal.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Diamine",
+      "color": "#6b4426",
+      "have": [
+        "Sample"
+      ],
+      "id": "diamine-winter-spice",
+      "name": "Winter Spice",
+      "notes": "Brown with blue shimmer and a little green sheen.",
+      "traits": [
+        "Sheen",
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Hongdian",
+      "color": "#5e3a2a",
+      "have": [
+        "Bottle"
+      ],
+      "id": "hongdian-coffee",
+      "name": "Coffee"
+    },
+    {
+      "base": "Dye",
+      "brand": "Hongdian",
+      "color": "#4aa3dc",
+      "have": [
+        "Bottle"
+      ],
+      "id": "hongdian-sky-blue",
+      "name": "Sky Blue"
+    },
+    {
+      "base": "Dye",
+      "brand": "Jacques Herbin",
+      "color": "#0e6b74",
+      "have": [
+        "Sample"
+      ],
+      "id": "jacques-herbin-1670-emerald-of-chivor",
+      "name": "1670 Emerald of Chivor",
+      "notes": "Teal with gold shimmer and red sheen.",
+      "traits": [
+        "Sheen",
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Jacques Herbin",
+      "color": "#553a80",
+      "have": [
+        "Sample"
+      ],
+      "id": "jacques-herbin-1798-amethyste-de-l-oural",
+      "name": "1798 Améthyste de l'Oural",
+      "notes": "Purple with silver shimmer.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Monteverde",
+      "color": "#4a5228",
+      "have": [
+        "Bottle"
+      ],
+      "id": "monteverde-olivine",
+      "name": "Olivine",
+      "notes": "Dark olive. Uses Monteverde's ITF formula, which reviewers find smooth-flowing.",
+      "traits": [
+        "Shading",
+        "Lubricated"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Noodler's",
+      "color": "#b3202c",
+      "have": [
+        "Bottle"
+      ],
+      "id": "noodler-s-eel-rattler-red",
+      "name": "Eel Rattler Red",
+      "notes": "Eel inks are lubricated for piston fillers and converters. Dries slowly.",
+      "traits": [
+        "Lubricated"
+      ]
+    },
+    {
+      "brand": "Oblation Papers & Press",
+      "color": "#1f4f4a",
+      "have": [
+        "Bottle"
+      ],
+      "id": "oblation-papers-press-sitka-spruce",
+      "name": "Sitka Spruce",
+      "notes": "Dark teal-green, made with Papier Plume."
+    },
+    {
+      "base": "Dye",
+      "brand": "Octopus Fluids",
+      "color": "#7a2a94",
+      "have": [
+        "Bottle"
+      ],
+      "id": "octopus-fluids-fairy",
+      "name": "Fairy",
+      "notes": "Violet. Sheen is described as gold, copper or green.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Octopus Fluids",
+      "color": "#233a94",
+      "have": [
+        "Bottle"
+      ],
+      "id": "octopus-fluids-sea-serpent",
+      "name": "Sea Serpent",
+      "notes": "Indigo with heavy copper sheen.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Organics Studio",
+      "color": "#0f5f70",
+      "have": [
+        "Bottle"
+      ],
+      "id": "organics-studio-henry-david-thoreau-walden-pond",
+      "name": "Henry David Thoreau Walden Pond",
+      "notes": "Dark teal with extreme red-purple sheen. Can smear and takes work to clean out.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Organics Studio",
+      "color": "#1f3fa8",
+      "have": [
+        "Bottle"
+      ],
+      "id": "organics-studio-nitrogen",
+      "name": "Nitrogen",
+      "notes": "Royal blue with extreme sheen. Dries slowly and can smear.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#1c1c20",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-black",
+      "name": "Black",
+      "notes": "Low shading, black sheen.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#2450b0",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-blue",
+      "name": "Blue",
+      "notes": "Reviewers mostly report good water resistance."
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#1273b8",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-iroshizuku-kon-peki",
+      "name": "Iroshizuku Kon-peki",
+      "notes": "Cerulean blue. Faint sheen on Tomoe River. Wet flow.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#d0344c",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-iroshizuku-momiji",
+      "name": "Iroshizuku Momiji",
+      "notes": "Autumn leaves red. A little gold sheen on Tomoe River."
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#6a4a9c",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-iroshizuku-murasaki-shikibu",
+      "name": "Iroshizuku Murasaki-shikibu",
+      "notes": "Japanese beautyberry purple. Wet flow.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#26262a",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-iroshizuku-take-sumi",
+      "name": "Iroshizuku Take-sumi",
+      "notes": "Bamboo charcoal black with black sheen. Wet flow, medium water resistance.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Pilot",
+      "color": "#8a1f5c",
+      "have": [
+        "Bottle"
+      ],
+      "id": "pilot-iroshizuku-yama-budo",
+      "name": "Iroshizuku Yama-budo",
+      "notes": "Crimson glory vine: magenta-purple with green-gold sheen. Wet flow.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Robert Oster",
+      "color": "#d9a21b",
+      "have": [
+        "Bottle"
+      ],
+      "id": "robert-oster-honey-bee",
+      "name": "Honey Bee",
+      "notes": "Golden yellow.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Robert Oster",
+      "color": "#3b2f25",
+      "have": [
+        "Bottle"
+      ],
+      "id": "robert-oster-motor-oil",
+      "name": "Motor Oil",
+      "notes": "Dark brown-black. Sheen depends on the paper.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sailor",
+      "color": "#5c2546",
+      "have": [
+        "Sample"
+      ],
+      "id": "sailor-manyo-kuzu",
+      "name": "Manyo Kuzu",
+      "notes": "Dark burgundy-purple. Green-gold sheen shows best with broad nibs. Wet flow.",
+      "traits": [
+        "Shading",
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sailor",
+      "color": "#a9a0cf",
+      "have": [
+        "Bottle"
+      ],
+      "id": "sailor-manyo-nekoyanagi",
+      "name": "Manyo Nekoyanagi",
+      "notes": "Pale purple that shifts to pink and blue. Best with broad nibs.",
+      "traits": [
+        "Shading",
+        "Color-shifting"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sailor",
+      "color": "#d8352a",
+      "have": [
+        "Bottle"
+      ],
+      "id": "sailor-shikiori-irori",
+      "name": "Shikiori Irori",
+      "notes": "Red-orange with gold sheen.",
+      "traits": [
+        "Sheen"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sailor",
+      "color": "#7f9a4a",
+      "have": [
+        "Bottle"
+      ],
+      "id": "sailor-shikiori-sasabune",
+      "name": "Shikiori Sasabune",
+      "notes": "Bamboo green.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sailor",
+      "color": "#6fb7cc",
+      "have": [
+        "Bottle"
+      ],
+      "id": "sailor-shikiori-yuki-akari",
+      "name": "Shikiori Yuki-akari",
+      "notes": "Pale blue to turquoise.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Sheaffer",
+      "color": "#6d4796",
+      "have": [
+        "Sample"
+      ],
+      "id": "sheaffer-purple",
+      "name": "Purple",
+      "notes": "Slightly muted purple.",
+      "traits": [
+        "Shading"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Wearingeul",
+      "color": "#dca636",
+      "have": [
+        "Bottle"
+      ],
+      "id": "wearingeul-a-star-splattered-hill",
+      "name": "A Star Splattered Hill",
+      "notes": "Amber yellow with gold shimmer.",
+      "traits": [
+        "Shimmer"
+      ]
+    },
+    {
+      "base": "Dye",
+      "brand": "Wearingeul",
+      "color": "#7da3c4",
+      "have": [
+        "Bottle"
+      ],
+      "id": "wearingeul-the-blue-castle",
+      "name": "The Blue Castle",
+      "notes": "Gray-blue.",
+      "traits": [
+        "Shading"
+      ]
+    }
+  ],
+  "nibs": [
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "grind": "Round",
+      "id": "diplomat-aero-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "grind": "Round",
+      "id": "esterbrook-estie-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "Faber-Castell",
+      "grind": "Round",
+      "id": "faber-castell-poly-flow-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "Fifty4T",
+      "fitting": "#6",
+      "grind": "Round",
+      "id": "fifty4t-titan-sl-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "Fifty4T",
+      "fitting": "#8",
+      "grind": "Round",
+      "id": "fifty4t-titan-ultem-f",
+      "material": "Steel",
+      "size": "F"
+    },
+    {
+      "brand": "Franklin-Christoph",
+      "fitting": "#6",
+      "grind": "Mini architect",
+      "id": "franklin-christoph-66-stabilis-mini-architect",
+      "material": "Steel"
+    },
+    {
+      "brand": "Gravitas",
+      "feed": "Plastic",
+      "fitting": "#6, JoWo-compatible thread",
+      "grind": "Round",
+      "id": "gravitas-pocket-delrin-f",
+      "material": "Steel",
+      "size": "F"
+    },
+    {
+      "brand": "Hongdian",
+      "feed": "Ebonite",
+      "fitting": "#8",
+      "grind": "Round",
+      "id": "hongdian-a9-f",
+      "material": "Steel",
+      "size": "F"
+    },
+    {
+      "brand": "Hongdian",
+      "grind": "Round",
+      "id": "hongdian-black-forest-1850-f",
+      "material": "Steel",
+      "size": "F"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#5",
+      "grind": "Round",
+      "id": "monteverde-axis-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "grind": "Round",
+      "id": "monteverde-innova-formula-m-f",
+      "material": "Steel",
+      "size": "F"
+    },
+    {
+      "brand": "Monteverde",
+      "fitting": "#5",
+      "flex": "Flex",
+      "id": "monteverde-monza-id-flex",
+      "material": "Steel",
+      "size": "Flex"
+    },
+    {
+      "brand": "Monteverde",
+      "fitting": "#5",
+      "flex": "Flex",
+      "id": "monteverde-monza-id-flex-2",
+      "material": "Steel",
+      "size": "Flex"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "flex": "Soft",
+      "id": "monteverde-mp1-omniflex",
+      "material": "Steel",
+      "notes": "Omniflex: springier than a standard steel nib.",
+      "size": "Omniflex"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "flex": "Soft",
+      "id": "monteverde-ritma-omniflex",
+      "material": "Steel",
+      "notes": "Omniflex: springier than a standard steel nib.",
+      "size": "Omniflex"
+    },
+    {
+      "brand": "JoWo",
+      "fitting": "#6",
+      "grind": "Round",
+      "id": "opus-88-demo-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "Pelikan",
+      "grind": "Round",
+      "id": "pelikan-souveran-m601-rudi-rother-ef",
+      "material": "14k gold",
+      "size": "EF"
+    },
+    {
+      "brand": "Pilot",
+      "fitting": "#15",
+      "grind": "Round",
+      "id": "pilot-custom-823-f",
+      "material": "14k gold",
+      "size": "F"
+    },
+    {
+      "brand": "Pilot",
+      "fitting": "Vanishing Point unit",
+      "grind": "Round",
+      "id": "pilot-vanishing-point-ls-m",
+      "material": "18k gold",
+      "size": "M"
+    },
+    {
+      "brand": "Sailor",
+      "grind": "Round",
+      "id": "sailor-tuzu-adjust-b",
+      "material": "Steel",
+      "size": "B"
+    },
+    {
+      "brand": "The Good Blue",
+      "feed": "Plastic",
+      "grind": "Round",
+      "id": "the-good-blue-l130-m",
+      "material": "Steel",
+      "size": "M"
+    },
+    {
+      "brand": "Tom's Studio",
+      "grind": "Architect",
+      "id": "tom-s-studio-the-studio-architect",
+      "notes": "Gold plated."
+    },
+    {
+      "brand": "Tom's Studio",
+      "grind": "Round",
+      "id": "tom-s-studio-the-studio-m",
+      "size": "M"
+    },
+    {
+      "brand": "TWSBI",
+      "grind": "Round",
+      "id": "twsbi-diamond-580-rg-ii-f",
+      "material": "Steel",
+      "notes": "Rose gold plated.",
+      "size": "F"
+    },
+    {
+      "brand": "TWSBI",
+      "grind": "Round",
+      "id": "twsbi-eco-f",
+      "material": "Steel",
+      "size": "F"
+    }
+  ],
+  "pens": [
+    {
+      "body": "Metal",
+      "brand": "Diplomat",
+      "filler": "Cartridge / converter",
+      "id": "diplomat-aero",
+      "inkings": [],
+      "model": "Aero",
+      "nib": "diplomat-aero-m",
+      "nibs": [
+        "diplomat-aero-m"
+      ],
+      "notes": "Aluminum."
+    },
+    {
+      "body": "Acrylic",
+      "brand": "Esterbrook",
+      "filler": "Cartridge / converter",
+      "id": "esterbrook-estie",
+      "inkings": [],
+      "model": "Estie",
+      "nib": "esterbrook-estie-m",
+      "nibs": [
+        "esterbrook-estie-m"
+      ],
+      "notes": "A sprung inner cap slows drying out."
+    },
+    {
+      "body": "Resin",
+      "brand": "Faber-Castell",
+      "filler": "Cartridge / converter",
+      "id": "faber-castell-poly-flow",
+      "inkings": [],
+      "model": "Poly Flow",
+      "nib": "faber-castell-poly-flow-m",
+      "nibs": [
+        "faber-castell-poly-flow-m"
+      ],
+      "notes": "Part-recycled plastic with a three-sided grip."
+    },
+    {
+      "body": "Acrylic",
+      "brand": "Fifty4T",
+      "filler": "Titan Filling System",
+      "id": "fifty4t-titan-sl",
+      "inkings": [],
+      "model": "Titan SL",
+      "nib": "fifty4t-titan-sl-m",
+      "nibs": [
+        "fifty4t-titan-sl-m"
+      ],
+      "notes": "Clear acrylic barrel, aluminum cap, steel section. About 4 ml."
+    },
+    {
+      "body": "Ultem",
+      "brand": "Fifty4T",
+      "filler": "Titan Filling System",
+      "id": "fifty4t-titan-ultem",
+      "inkings": [],
+      "model": "Titan Ultem",
+      "nib": "fifty4t-titan-ultem-f",
+      "nibs": [
+        "fifty4t-titan-ultem-f"
+      ],
+      "notes": "Ultem with titanium and stainless steel parts."
+    },
+    {
+      "body": "Acrylic",
+      "brand": "Franklin-Christoph",
+      "filler": "Cartridge / converter",
+      "id": "franklin-christoph-66-stabilis",
+      "inkings": [],
+      "model": "66 Stabilis",
+      "nib": "franklin-christoph-66-stabilis-mini-architect",
+      "nibs": [
+        "franklin-christoph-66-stabilis-mini-architect"
+      ],
+      "notes": "Can also be eyedroppered, about 3.5 ml."
+    },
+    {
+      "body": "Delrin",
+      "brand": "Gravitas",
+      "filler": "Cartridge / converter",
+      "id": "gravitas-pocket-delrin",
+      "inkings": [],
+      "model": "Pocket Delrin",
+      "nib": "gravitas-pocket-delrin-f",
+      "nibs": [
+        "gravitas-pocket-delrin-f"
+      ],
+      "notes": "Can also be eyedroppered."
+    },
+    {
+      "body": "Metal",
+      "brand": "Hongdian",
+      "filler": "Cartridge / converter",
+      "id": "hongdian-a9",
+      "inkings": [],
+      "model": "A9",
+      "nib": "hongdian-a9-f",
+      "nibs": [
+        "hongdian-a9-f"
+      ],
+      "notes": "Aluminum with a moire pattern."
+    },
+    {
+      "body": "Metal",
+      "brand": "Hongdian",
+      "filler": "Cartridge / converter",
+      "id": "hongdian-black-forest-1850",
+      "inkings": [],
+      "model": "Black Forest (1850)",
+      "nib": "hongdian-black-forest-1850-f",
+      "nibs": [
+        "hongdian-black-forest-1850-f"
+      ]
+    },
+    {
+      "body": "Metal",
+      "brand": "Monteverde",
+      "filler": "Cartridge / converter",
+      "id": "monteverde-axis",
+      "inkings": [],
+      "model": "Axis",
+      "nib": "monteverde-axis-m",
+      "nibs": [
+        "monteverde-axis-m"
+      ],
+      "notes": "Aluminum pocket pen. The cap posts magnetically. Takes a mini converter."
+    },
+    {
+      "body": "Metal",
+      "brand": "Monteverde",
+      "filler": "Cartridge / converter",
+      "id": "monteverde-innova-formula-m",
+      "inkings": [],
+      "model": "Innova Formula M",
+      "nib": "monteverde-innova-formula-m-f",
+      "nibs": [
+        "monteverde-innova-formula-m-f"
+      ],
+      "notes": "Brass barrel under a braided stainless steel sleeve."
+    },
+    {
+      "body": "Resin",
+      "brand": "Monteverde",
+      "filler": "Cartridge / converter",
+      "id": "monteverde-monza-id",
+      "inkings": [],
+      "model": "Monza ID",
+      "nib": "monteverde-monza-id-flex",
+      "nibs": [
+        "monteverde-monza-id-flex"
+      ],
+      "notes": "Transparent. Can also be eyedroppered, about 5 ml."
+    },
+    {
+      "body": "Resin",
+      "brand": "Monteverde",
+      "filler": "Cartridge / converter",
+      "id": "monteverde-monza-id-2",
+      "inkings": [],
+      "model": "Monza ID",
+      "nib": "monteverde-monza-id-flex-2",
+      "nibs": [
+        "monteverde-monza-id-flex-2"
+      ],
+      "notes": "Transparent. Can also be eyedroppered, about 5 ml."
+    },
+    {
+      "body": "Resin",
+      "brand": "Monteverde",
+      "filler": "Piston",
+      "id": "monteverde-mp1",
+      "inkings": [],
+      "model": "MP1",
+      "nib": "monteverde-mp1-omniflex",
+      "nibs": [
+        "monteverde-mp1-omniflex"
+      ],
+      "notes": "Transparent barrel, about 2 ml. The piston knob locks."
+    },
+    {
+      "body": "Metal",
+      "brand": "Monteverde",
+      "filler": "Cartridge / converter",
+      "id": "monteverde-ritma",
+      "inkings": [],
+      "model": "Ritma",
+      "nib": "monteverde-ritma-omniflex",
+      "nibs": [
+        "monteverde-ritma-omniflex"
+      ],
+      "notes": "The cap is magnetic, both closed and posted."
+    },
+    {
+      "body": "Acrylic",
+      "brand": "Opus 88",
+      "filler": "Eyedropper",
+      "id": "opus-88-demo",
+      "inkings": [],
+      "model": "Demo",
+      "nib": "opus-88-demo-m",
+      "nibs": [
+        "opus-88-demo-m"
+      ],
+      "notes": "Has a shut-off valve worked by the piston knob."
+    },
+    {
+      "body": "Metal",
+      "brand": "Pelikan",
+      "filler": "Piston",
+      "id": "pelikan-souveran-m601-rudi-rother",
+      "inkings": [],
+      "model": "Souverän M601 Rudi Rother",
+      "nib": "pelikan-souveran-m601-rudi-rother-ef",
+      "nibs": [
+        "pelikan-souveran-m601-rudi-rother-ef"
+      ],
+      "notes": "Art Collection special edition. Printed, lacquered brass barrel with green resin cap and section."
+    },
+    {
+      "body": "Resin",
+      "brand": "Pilot",
+      "filler": "Vacuum",
+      "id": "pilot-custom-823",
+      "inkings": [],
+      "model": "Custom 823",
+      "nib": "pilot-custom-823-f",
+      "nibs": [
+        "pilot-custom-823-f"
+      ],
+      "notes": "Has a shut-off valve."
+    },
+    {
+      "body": "Metal",
+      "brand": "Pilot",
+      "filler": "Cartridge / converter",
+      "id": "pilot-vanishing-point-ls",
+      "inkings": [],
+      "model": "Vanishing Point LS",
+      "nib": "pilot-vanishing-point-ls-m",
+      "nibs": [
+        "pilot-vanishing-point-ls-m"
+      ],
+      "notes": "Retractable: click to extend the nib, twist to retract it. Uses Pilot cartridges or a CON-40."
+    },
+    {
+      "body": "Resin",
+      "brand": "Sailor",
+      "filler": "Cartridge / converter",
+      "id": "sailor-tuzu-adjust",
+      "inkings": [],
+      "model": "TUZU Adjust",
+      "nib": "sailor-tuzu-adjust-b",
+      "nibs": [
+        "sailor-tuzu-adjust-b"
+      ],
+      "notes": "Recycled polycarbonate. The grip rotates in 10-degree steps. Uses Sailor cartridges."
+    },
+    {
+      "body": "Metal",
+      "brand": "The Good Blue",
+      "filler": "Cartridge / converter",
+      "id": "the-good-blue-l130",
+      "inkings": [],
+      "model": "L130",
+      "nib": "the-good-blue-l130-m",
+      "nibs": [
+        "the-good-blue-l130-m"
+      ],
+      "notes": "Aluminum and brass."
+    },
+    {
+      "body": "Metal",
+      "brand": "Tom's Studio",
+      "filler": "Cartridge / converter",
+      "id": "tom-s-studio-the-studio",
+      "inkings": [],
+      "model": "The Studio",
+      "nib": "tom-s-studio-the-studio-m",
+      "nibs": [
+        "tom-s-studio-the-studio-m",
+        "tom-s-studio-the-studio-architect"
+      ],
+      "notes": "Anodized aluminum."
+    },
+    {
+      "body": "Resin",
+      "brand": "TWSBI",
+      "filler": "Piston",
+      "id": "twsbi-diamond-580-rg-ii",
+      "inkings": [],
+      "model": "Diamond 580 RG II",
+      "nib": "twsbi-diamond-580-rg-ii-f",
+      "nibs": [
+        "twsbi-diamond-580-rg-ii-f"
+      ],
+      "notes": "About 1.9 ml."
+    },
+    {
+      "body": "Resin",
+      "brand": "TWSBI",
+      "filler": "Piston",
+      "id": "twsbi-eco",
+      "inkings": [],
+      "model": "Eco",
+      "nib": "twsbi-eco-f",
+      "nibs": [
+        "twsbi-eco-f"
+      ]
+    }
+  ]
+}
